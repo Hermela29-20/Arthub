@@ -1,0 +1,157 @@
+/* Responsive grid used wherever artworks are listed */
+.artcard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 28px;
+  align-items: stretch;
+}
+
+.artcard {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 16px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.artcard:hover,
+.artcard:focus-within {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.artcard-link {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  margin: 0;
+  color: inherit;
+  font-weight: normal;
+  text-align: left;
+  line-height: 1.3;
+}
+
+.artcard-cover {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  margin-bottom: 12px;
+  background: #eee;
+}
+
+.artcard-cover img {
+  display: block;
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.artcard:hover .artcard-cover img {
+  transform: scale(1.05);
+}
+
+.artcard-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 5px 12px;
+  border-radius: 14px;
+  background: #222;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.artcard-badge.is-sold {
+  background: #b91c1c;
+}
+
+.artcard-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #111;
+}
+
+.artcard-artist,
+.artcard-meta,
+.artcard-rating {
+  margin: 2px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.artcard-price {
+  margin-top: 10px;
+  font-size: 17px;
+  font-weight: 700;
+  color: #111;
+}
+
+.artcard-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.artcard-button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 12px;
+  background: #111;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.artcard-button:hover:not(:disabled) {
+  background: #333;
+}
+
+.artcard-button:disabled {
+  background: #aaa;
+  cursor: default;
+}
+
+.artcard-heart {
+  flex: 0 0 auto;
+  padding: 10px 16px;
+}
+
+.artcard-heart.is-active {
+  background: #b00020;
+}
+
+.artcard-heart.is-active:hover {
+  background: #8e001a;
+}
+
+.artcard a:focus-visible,
+.artcard-button:focus-visible {
+  outline: 3px solid #ff4d4d;
+  outline-offset: 2px;
+}
+
+@media (max-width: 500px) {
+  .artcard-cover img {
+    height: 190px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .artcard,
+  .artcard-cover img {
+    transition: none;
+  }
+  .artcard:hover,
+  .artcard:focus-within {
+    transform: none;
+  }
+}

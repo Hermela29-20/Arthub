@@ -1,0 +1,112 @@
+/* Artist.css */
+
+/* General container */
+.artist-page .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Intro section */
+.artist-page .intro {
+  text-align: center;
+  margin-bottom: 30px;
+  margin-top: 70px;
+}
+
+.artist-page .intro h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.artist-page .intro p {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* Search input */
+.artist-search {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.artist-search input {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px 15px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.artist-search input:focus {
+  border-color: #555;
+  box-shadow: 0 0 5px rgba(0, 119, 255, 0.3);
+}
+
+/* Artist grid */
+.artist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* Artist card */
+.artist-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 15px;
+  margin: 0;
+  color: inherit;
+  font-weight: normal;
+  line-height: 1.3;
+}
+
+.artist-card:focus-visible {
+  outline: 3px solid #ff4d4d;
+  outline-offset: 2px;
+}
+
+.artist-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* Artist image */
+.artist-card .artist-cover {
+  width: 100%;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  overflow: hidden;
+}
+
+.artist-card .artist-cover img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  height: 220px;
+}
+
+/* Artist name */
+.artist-card h3 {
+  margin: 12px 15px 5px;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+/* Full bio */
+.artist-card .bio {
+  margin: 0 15px 15px;
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.5;
+  text-align: center;
+}

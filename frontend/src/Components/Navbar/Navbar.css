@@ -1,0 +1,126 @@
+/* ===== NAVBAR BASE ===== */
+.navbar-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: white;
+  padding: 6px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  z-index: 100;
+}
+
+/* LOGO */
+.logo {
+  width: 150px;
+  height: 60px;
+  object-fit: cover;
+}
+
+.logo-link {
+  margin: 0;
+}
+
+/* LINKS */
+nav ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  margin: 0;
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:focus-visible {
+  outline: 3px solid #ff4d4d;
+  outline-offset: 3px;
+}
+
+nav ul li a:hover {
+  color: #ff4d4d;
+}
+
+/* ACTIVE LINK */
+.active-link {
+  color: #ff4d4d;
+  border-bottom: 2px solid #ff4d4d;
+  padding-bottom: 3px;
+}
+
+/* CART */
+.cart {
+  position: relative;
+}
+
+.cart-icon {
+  width: 28px;
+}
+
+.cart-count {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #ff4d4d;
+  color: white;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+/* HAMBURGER WRAPPER */
+.hamburger-wrapper {
+  display: none; /* Hidden on desktop */
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .hamburger-wrapper {
+    display: block;
+    z-index: 101; /* Make sure it’s above nav */
+  }
+
+  nav ul {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 240px;
+    height: 100vh;
+    background: white;
+    flex-direction: column;
+    padding: 80px 20px;
+    gap: 25px;
+    transition: right 0.3s ease;
+    box-shadow: -2px 0 10px rgba(0,0,0,0.2);
+    z-index: 99;
+  }
+
+  nav ul.active {
+    right: 0;
+  }
+
+  nav ul li {
+    margin: 18px 0;
+    font-size: 18px;
+  }
+}
+
+/* ===== OVERLAY ===== */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.3);
+  z-index: 50;
+}

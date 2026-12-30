@@ -1,0 +1,5 @@
+node_modules
+# Local database: generated and seeded automatically on first start
+art.db
+art.db-journal
+.DS_Store

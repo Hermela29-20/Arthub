@@ -1,0 +1,13 @@
+{
+  "name": "arthub",
+  "private": true,
+  "version": "1.0.0",
+  "description": "ArtHub \u2014 full-stack art marketplace (React + Node.js + SQLite)",
+  "scripts": {
+    "setup": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:api": "npm --prefix backend run dev",
+    "dev:web": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "lint": "npm --prefix frontend run lint"
+  }
+}

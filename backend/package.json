@@ -1,0 +1,17 @@
+{
+  "name": "arthub-backend",
+  "version": "1.0.0",
+  "description": "REST API for ArtHub (Node.js + SQLite)",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "sqlite3": "^5.1.7"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

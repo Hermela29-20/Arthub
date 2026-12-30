@@ -1,0 +1,216 @@
+{
+  "artists": [
+    {
+      "id": 1,
+      "name": "Sarah Mitchell",
+      "location": "Addis Ababa",
+      "bio": "Contemporary abstract artist based in Addis. My work explores the intersection of color, emotion, and movement.",
+      "profile_img": "/images/profile-picture-3.webp"
+    },
+    {
+      "id": 2,
+      "name": "Marcus Chen",
+      "location": "Addis Ababa",
+      "bio": "Digital artist and illustrator creating vibrant portraits that celebrate diversity and human connection.",
+      "profile_img": "/images/profile-picture-2.jpeg"
+    },
+    {
+      "id": 3,
+      "name": "Elena Rodriguez",
+      "location": "Addis Ababa",
+      "bio": "Landscape watercolor artist inspired by nature's beauty. Each piece captures the essence of different locations around the world.",
+      "profile_img": "/images/profile-picture-4.jpg"
+    },
+    {
+      "id": 4,
+      "name": "James Morrison",
+      "location": "Addis Ababa",
+      "bio": "Traditional oil painter with a passion for classical techniques and modern subjects.",
+      "profile_img": "/images/profile-picture-1.jpeg"
+    },
+    {
+      "id": 5,
+      "name": "Amira Solano",
+      "location": "Addis Ababa",
+      "bio": "Visual artist who blends realism with glitch-style digital distortion. Fascinated by storms and electricity.",
+      "profile_img": "/images/profile-picture-5.jpeg"
+    },
+    {
+      "id": 6,
+      "name": "Miro Dagen",
+      "location": "Addis Ababa",
+      "bio": "Painter known for turning desert landscapes into emotional stories. Mixes earthy tones with bold modern strokes.",
+      "profile_img": "/images/profile-picture-6.jpeg"
+    }
+  ],
+  "artworks": [
+    {
+      "id": 1,
+      "title": "Classical Revival",
+      "artist_id": 4,
+      "location": "Addis Ababa",
+      "type": "Oil",
+      "price": 4500,
+      "year": "2023",
+      "status": "Available",
+      "description": "Alpine peaks lifting out of a sea of cloud at first light, painted with the patience of the old masters.",
+      "image": "/images/art-01.jpeg"
+    },
+    {
+      "id": 2,
+      "title": "Digital Soul",
+      "artist_id": 2,
+      "location": "Addis Ababa",
+      "type": "Digital",
+      "price": 1200,
+      "year": "2024",
+      "status": "Available",
+      "description": "A figure dissolving into ribbons of molten light, rendered as a single flowing digital study.",
+      "image": "/images/art-02.jpeg"
+    },
+    {
+      "id": 3,
+      "title": "Coastal Serenity",
+      "artist_id": 3,
+      "location": "Addis Ababa",
+      "type": "Watercolor",
+      "price": 950,
+      "year": "2022",
+      "status": "Available",
+      "description": "Loose washes of teal, coral and ochre build a sun-warmed coastline in quick, confident strokes.",
+      "image": "/images/art-03.jpeg"
+    },
+    {
+      "id": 4,
+      "title": "Morning Light",
+      "artist_id": 1,
+      "location": "Addis Ababa",
+      "type": "Oil",
+      "price": 3200,
+      "year": "2023",
+      "status": "Available",
+      "description": "A lone sculptural tree stands in an open courtyard, caught in the soft glow of early morning.",
+      "image": "/images/art-04.jpeg"
+    },
+    {
+      "id": 5,
+      "title": "Urban Dreams",
+      "artist_id": 1,
+      "location": "Addis Ababa",
+      "type": "Digital",
+      "price": 1800,
+      "year": "2024",
+      "status": "Available",
+      "description": "Two figures share a quiet moment inside a saturated field of blue, gold and magenta.",
+      "image": "/images/art-05.jpeg"
+    },
+    {
+      "id": 6,
+      "title": "Forest Whisper",
+      "artist_id": 3,
+      "location": "Addis Ababa",
+      "type": "Watercolor",
+      "price": 1100,
+      "year": "2022",
+      "status": "Available",
+      "description": "Thick, expressive strokes of yellow, red and turquoise collide in an energetic abstract.",
+      "image": "/images/art-06.jpeg"
+    },
+    {
+      "id": 7,
+      "title": "Digital Waves",
+      "artist_id": 2,
+      "location": "Addis Ababa",
+      "type": "Digital",
+      "price": 1500,
+      "year": "2025",
+      "status": "Available",
+      "description": "Faceted metallic planes catch and fracture the light in a study of geometry and reflection.",
+      "image": "/images/art-07.jpeg"
+    },
+    {
+      "id": 8,
+      "title": "Sunset Horizon",
+      "artist_id": 3,
+      "location": "Addis Ababa",
+      "type": "Watercolor",
+      "price": 1200,
+      "year": "2021",
+      "status": "Available",
+      "description": "A sunlit arcaded courtyard framed by climbing plants, painted in warm, earthy tones.",
+      "image": "/images/art-08.jpeg"
+    },
+    {
+      "id": 9,
+      "title": "Glitch Portrait",
+      "artist_id": 5,
+      "location": "Addis Ababa",
+      "type": "Digital",
+      "price": 2000,
+      "year": "2024",
+      "status": "Available",
+      "description": "A sailboat drifts on deep blue water beside a terracotta-roofed village in bright, textured color.",
+      "image": "/images/art-09.jpeg"
+    },
+    {
+      "id": 10,
+      "title": "Desert Mirage",
+      "artist_id": 6,
+      "location": "Addis Ababa",
+      "type": "Oil",
+      "price": 4000,
+      "year": "2023",
+      "status": "Available",
+      "description": "Two stylised profiles in turquoise and terracotta stand against a golden, ornamented ground.",
+      "image": "/images/art-10.jpeg"
+    },
+    {
+      "id": 11,
+      "title": "Morning Dew",
+      "artist_id": 3,
+      "location": "Addis Ababa",
+      "type": "Watercolor",
+      "price": 1000,
+      "year": "2021",
+      "status": "Available",
+      "description": "A self-portrait in swirling, rhythmic brushwork, every line bending toward the sitter's gaze.",
+      "image": "/images/art-11.jpeg"
+    },
+    {
+      "id": 12,
+      "title": "Abstract Storm",
+      "artist_id": 5,
+      "location": "Addis Ababa",
+      "type": "Digital",
+      "price": 2300,
+      "year": "2025",
+      "status": "Available",
+      "description": "A glowing sunset sky above a still lake edged with evergreens and autumn-coloured grass.",
+      "image": "/images/art-12.jpeg"
+    },
+    {
+      "id": 13,
+      "title": "City Lights",
+      "artist_id": 4,
+      "location": "Addis Ababa",
+      "type": "Oil",
+      "price": 3700,
+      "year": "2022",
+      "status": "Available",
+      "description": "A formal double portrait in a richly furnished interior, detailed down to the last reflection.",
+      "image": "/images/art-13.jpeg"
+    },
+    {
+      "id": 14,
+      "title": "Forest Echo",
+      "artist_id": 6,
+      "location": "Addis Ababa",
+      "type": "Oil",
+      "price": 4200,
+      "year": "2023",
+      "status": "Available",
+      "description": "A figure in flowing blue robes kneels inside a gothic hall, glowing against deep reds and golds.",
+      "image": "/images/art-14.jpeg"
+    }
+  ]
+}
